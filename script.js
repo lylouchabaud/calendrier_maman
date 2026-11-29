@@ -20,7 +20,7 @@ const surprises = {
              "<img src='https://i.postimg.cc/Bn1rCDWL/IMG-7576.jpg' class='zoomable-photo' style='width: 45%; max-width: 150px; aspect-ratio: 1/1; object-fit: cover; border-radius: 8px; border: 1px solid #f4c96b44; cursor: pointer;' alt='Photo 2'>" +
              "</div>"
   },
-  3: {
+  7: {
     icon: "❤️",
     title: "Petit mot du jour !",
     content: "Coucou maman ❤️, j'espère que tu vas passer une bonne journée ! On se voit ce soir ! Plein de bisous, je t'aime ❤️🥰"
@@ -41,7 +41,7 @@ const surprises = {
     title: "Un souvenir drôle",
     content: "Je pense qu'un souvenir que l'on n'oubliera jamais est celui du café d'Espagne quand on est partis tous les 4 en 2025. Le moment où tu as pris la commande avec la serveuse... Je n'ai jamais autant ri de ma vie ! 😂😂😂😂"
   },
-  7: {
+  3: {
     icon: "💖",
     title: "Un doux message",
     content: "Maman, je voulais juste te rappeler que tu es la meilleure ! Sans toi je n'aurais pas mon pancake du matin, mes vêtements resteraient dans la salle de bain chaque soir et ne seraient pas repassés... Bref, t'es la meilleure maman du monde ! ❤️"
