@@ -102,7 +102,7 @@ const surprises = {
   16: {
     icon: "🌟",
     title: "Un compliment sincère",
-    content: "Coucou maman ❤️, Sache que faire la course avec toi à chaque fois qu'on mes draps est une réel compétition à mes yeux 🤣! Plein de bisous 😘 Je t'aime ❤️"
+    content: "Coucou maman ❤️, Sache que faire la course avec toi à chaque fois qu'on mes boutons de draps est une réel compétition à mes yeux 🤣! Plein de bisous 😘 Je t'aime ❤️"
   },
   17: {
     icon: "🤣",
