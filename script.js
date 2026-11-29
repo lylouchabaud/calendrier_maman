@@ -39,7 +39,7 @@ const surprises = {
   6: {
     icon: "😂",
     title: "Un souvenir drôle",
-    content: "Je pense qu'un souvenir que l'on n'oubliera jamais est celui du café d'Espagne quand on est partis tous les 4 en 2025. Le moment où tu as pris les commandes avec la serveuse... Je n'ai jamais autant ri de ma vie ! 😂😂😂😂"
+    content: "Je pense qu'un souvenir que l'on n'oubliera jamais est celui du café d'Espagne quand on est partis tous les 4 en 2025. Le moment où tu as pris la commande avec la serveuse... Je n'ai jamais autant ri de ma vie ! 😂😂😂😂"
   },
   7: {
     icon: "💖",
@@ -102,7 +102,7 @@ const surprises = {
   16: {
     icon: "🌟",
     title: "Un compliment sincère",
-    content: "Coucou maman ❤️, j'espère que tu vas passer une bonne journée ! Plein de bisous 😘 Je t'aime ❤️"
+    content: "Coucou maman ❤️, Sache que faire la course avec toi à chaque fois qu'on mes draps est une réel compétition à mes yeux 🤣! Plein de bisous 😘 Je t'aime ❤️"
   },
   17: {
     icon: "🤣",
