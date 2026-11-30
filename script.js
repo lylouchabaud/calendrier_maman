@@ -7,9 +7,9 @@ let MODE_TEST = false; // Mis à false pour débloquer les cases selon la date r
 
 const surprises = {
   1: {
-    icon: "💌",
-    title: "Un cadeau juste pour toi",
-    content: "Maman, bienvenue dans ton calendrier ! Pour te montrer que tu es la meilleure maman du monde, je t'ai fait un calendrier personnalisé juste pour toi. Du coup 2 au 24 décembre, tu auras chaque jour une petite surprise spécialement pour toi. J'espère qu'il va te plaire. Bon mois de décembre ! ❤️"
+    icon: "🎄",
+    title: "C'est parti !",
+    content: "Coucou maman ❤️ ! Ça y est, le mois de décembre commence enfin. J'espère que tu es prête pour 24 jours de petites surprises, de souvenirs et d'amour rien qu'à toi. Ouvre les cases au fil des jours et profite bien de ton calendrier ! Je t'aime fort fort fort 🥰✨"
   },
   2: {
     icon: "📸",
