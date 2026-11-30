@@ -43,6 +43,16 @@
         <p id="login-error" class="error" role="alert"></p>
       </form>
 
+      <!-- BOUTON ET MESSAGE PERSONNALISÉ SUR LA PAGE D'ACCUEIL -->
+      <div style="margin-top: 20px;">
+        <button id="info-btn" class="secondary-button" type="button" style="background: transparent; border: 1px solid var(--gold); color: var(--gold); font-size: 13px; padding: 10px 15px; width: 100%;">
+          💬 Un petit mot avant de commencer...
+        </button>
+        <div id="info-box" class="hidden" style="margin-top: 12px; padding: 12px; background: #071426; border-radius: 10px; border: 1px solid #f4c96b44; color: var(--muted); font-size: 13px; text-align: left; line-height: 1.5;">
+          Écris ton texte personnel ici ! Par exemple : "Pense bien à demander de l'aide à Lylou si tu n'arrives pas à trouver le mot de passe, ou profite bien de chaque surprise !" ❤️
+        </div>
+      </div>
+
       <p class="little-note">Un petit cadeau préparé avec amour ❤️</p>
     </div>
   </div>
@@ -81,7 +91,7 @@
 
     <!-- BOUTON ET MENU SECRET LYLOU -->
     <div class="secret-admin-container">
-      <button id="toggle-admin-btn" class="secondary-button" type="button">✨ Mode Secret </button>
+      <button id="toggle-admin-btn" class="secondary-button" type="button">✨ Mode Secret</button>
       
       <div id="admin-panel" class="admin-panel hidden">
         <p class="eyebrow">ESPACE SECRET</p>
@@ -120,6 +130,8 @@
       <h2 id="modal-title">Une surprise pour toi</h2>
       <div id="modal-content" class="modal-content"></div>
       <p class="modal-signature">Je t'aime maman ❤️</p>
+      <button id="modal-ok" class="secondary-button" type="button">
+        C'est adorable ♥
       </button>
     </div>
   </div>
