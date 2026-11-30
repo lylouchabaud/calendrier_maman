@@ -501,6 +501,16 @@ function launchConfetti() {
   }
 }
 
+// Gestion du clic sur le nouveau bouton d'information de la page d'accueil
+const infoBtn = document.getElementById("info-btn");
+const infoBox = document.getElementById("info-box");
+
+if (infoBtn && infoBox) {
+  infoBtn.addEventListener("click", () => {
+    infoBox.classList.toggle("hidden");
+  });
+}
+
 // Enregistrement du Service Worker pour permettre l'installation PWA
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
