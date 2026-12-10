@@ -66,10 +66,9 @@ const surprises = {
     content: "Coucou maman ❤️, sache que ce soir je m'engage à faire à manger ! J'espère que le repas sera simple à faire 😅 Bisous, je t'aime ❤️"
   },
   11: {
-    icon: "🧩",
-    title: "Énigme n°2 : Le message anonyme",
-    content: "Un message anonyme est retrouvé dans la cuisine :\n« Je suis passé à 20 h 15. J’ai vu tout le monde, mais personne ne m’a vu. »\n\nÀ cette heure-là :\n- Stéphanie était dans la cuisine.\n- Kevin prenait sa douche.\n- Lylou travaillait dans sa chambre.\n- Mya jouait avec Oslo dans le couloir.\n- Myranda était dans son enclos.\n\nLa caméra du couloir montre une silhouette qui passe sans s’arrêter. On distingue seulement deux longues oreilles.\n\nQuestion : qui a écrit le message ?",
-    solution: "Myranda ! Ses longues oreilles sont le détail révélateur. Le message est probablement une plaisanterie ou une mise en scène… même si le lapin n'a pas encore appris à écrire !"
+    icon: "🤣",
+    title: "Souvenir drôle 🤣",
+    content: "Je pense qu'en souvenirs drôles, tu nous sors des pépites maman ❤️😅. Mais je pense que j'oublierai jamais ta fameuse phrase (c'est une leçon de vie 🤣) que tu nous as sortie à table... S'il te plaît maman, continue de nous faire rire comme ça 🤣 ❤️. Bisous, je t'aime, bonne journée !"
   },
   12: {
     icon: "🌟",
