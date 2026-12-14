@@ -518,3 +518,43 @@ if ("serviceWorker" in navigator) {
       .catch((err) => console.log("Erreur Service Worker :", err));
   });
 }
+function openLockedMessage(day) {
+  modalIcon.textContent = "🤫";
+  modalDay.textContent = `CASE N°${day}`;
+  modalTitle.textContent = "Pas si vite maman !";
+  modalContent.innerHTML = `<div style="white-space: pre-line;">Cette case garde encore son secret pour le moment... Continue de chercher ou reviens au bon jour ! ❤️✨</div>`;
+
+  modal.classList.remove("hidden");
+  document.body.style.overflow = "hidden";
+  closeModalButton.focus();
+}
+if (isLocked) {
+      button.classList.add("is-locked-hidden");
+    }
+
+    if (isOpened) {
+      button.classList.add("is-opened");
+    }
+
+    button.setAttribute(
+      "aria-label",
+      `Case mystère numéro ${day}`
+    );
+
+    const number = document.createElement("span");
+    number.className = "day-number";
+    number.textContent = String(day).padStart(2, "0");
+
+    const symbol = document.createElement("span");
+    symbol.className = "day-symbol";
+    symbol.textContent = isOpened ? "♥" : "✦";
+
+    button.append(number, symbol);
+
+    button.addEventListener("click", () => {
+      if (isLocked) {
+        openLockedMessage(day);
+      } else {
+        openSurprise(day);
+      }
+    });
