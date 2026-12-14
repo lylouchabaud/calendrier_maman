@@ -92,7 +92,7 @@ const surprises = {
              "<img src='https://i.postimg.cc/K8S2wQDg/IMG-3095.jpg' class='zoomable-photo' style='width: 45%; max-width: 150px; aspect-ratio: 1/1; object-fit: cover; border-radius: 8px; border: 1px solid #f4c96b44; cursor: pointer;' alt='Photo 2'>" +
              "</div>"
   },
-  15: {
+  20: {
     icon: "🧩",
     title: "Énigme n°3 : La décoration brisée",
     content: "À 22 h, une précieuse décoration de Noël est retrouvée brisée. Stéphanie soupçonne un sabotage.\n\nLes déclarations :\n- Kevin : « J’étais au salon de 21 h 30 à 22 h. »\n- Stéphanie : « J’étais au téléphone jusqu’à 21 h 45. »\n- Lylou : « Je suis sortie de ma chambre à 21 h 50 et j’ai vu Kevin dans le couloir. »\n- Mya : « J’ai entendu un gros bruit à 21 h 40. »\n\nUn détail change tout : l’horloge du salon s’était arrêtée à 21 h 35, et Kevin affirme s’être fié à cette horloge pour donner son horaire.\n\nQuestion : pourquoi l’alibi de Kevin est-il suspect ?",
@@ -124,7 +124,7 @@ const surprises = {
              "<img src='https://i.postimg.cc/8PW577y2/IMG-1062.jpg' class='zoomable-photo' style='width: 45%; max-width: 150px; aspect-ratio: 1/1; object-fit: cover; border-radius: 8px; border: 1px solid #f4c96b44; cursor: pointer;' alt='Photo 2'>" +
              "</div>"
   },
-  20: {
+  15: {
     icon: "🌟",
     title: "Les 3 choses que je préfère chez toi",
     content: "1. Ton flair d'enfer : tu sais toujours quand quelque chose ne va pas, même à distance.\n" +
