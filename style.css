@@ -548,3 +548,7 @@ h2 {
     padding: 32px 22px;
   }
 }
+.day-card.is-locked-hidden {
+  opacity: 1;
+  filter: none;
+}
