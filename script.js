@@ -104,9 +104,9 @@ const surprises = {
     content: "Coucou maman ❤️, Sache que faire la course avec toi à chaque fois qu'on mes boutons de draps est une réel compétition à mes yeux 🤣! Plein de bisous 😘 Je t'aime ❤️"
   },
   17: {
-    icon: "🤣",
-    title: "Souvenir drôle 🤣",
-    content: "Je pense qu'en souvenirs drôles, tu nous sors des pépites maman ❤️😅. Mais je pense que j'oublierai jamais ta fameuse phrase (c'est une leçon de vie 🤣) que tu nous as sortie à table... S'il te plaît maman, continue de nous faire rire comme ça 🤣 ❤️. Bisous, je t'aime, bonne journée !"
+  icon: "🥰",
+  title: "Merci maman",
+  content: "Maman, merci pour tout ce que tu fais pour nous chaque jour. Tu es géniale, je t'aime très fort ! ❤️✨"
   },
   18: {
     icon: "❤️",
