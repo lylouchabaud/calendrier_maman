@@ -93,11 +93,10 @@ const surprises = {
              "</div>"
   },
   20: {
-    icon: "🧩",
-    title: "Énigme n°3 : La décoration brisée",
-    content: "À 22 h, une précieuse décoration de Noël est retrouvée brisée. Stéphanie soupçonne un sabotage.\n\nLes déclarations :\n- Kevin : « J’étais au salon de 21 h 30 à 22 h. »\n- Stéphanie : « J’étais au téléphone jusqu’à 21 h 45. »\n- Lylou : « Je suis sortie de ma chambre à 21 h 50 et j’ai vu Kevin dans le couloir. »\n- Mya : « J’ai entendu un gros bruit à 21 h 40. »\n\nUn détail change tout : l’horloge du salon s’était arrêtée à 21 h 35, et Kevin affirme s’être fié à cette horloge pour donner son horaire.\n\nQuestion : pourquoi l’alibi de Kevin est-il suspect ?",
-    solution: "Son horaire n'est pas fiable. Une horloge arrêtée à 21 h 35 ne permet pas de prouver qu'il était au salon jusqu'à 22 h. Cela rend son alibi douteux, mais ne prouve pas qu'il a cassé la décoration !"
-  },
+    icon: "🥐",
+  title: "Matin du dimanche",
+  content: "Coucou maman, bon dimanche ! Pas de réveil pressé aujourd'hui, profite de ta matinée tranquille. Bisous !"
+  }, 
   16: {
     icon: "🌟",
     title: "Un compliment sincère",
