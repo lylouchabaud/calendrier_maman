@@ -132,10 +132,12 @@ const surprises = {
              "💬 Bref, t'es tout simplement la meilleure maman du monde ! ✨"
   },
   21: {
-    icon: "🧩",
-    title: "Énigme n°4 : Le bijou disparu",
-    content: "Un bijou a disparu dans la maison. La famille interroge les suspects.\n- Stéphanie dit l’avoir posé sur la commode.\n- Kevin affirme ne pas être entré dans la chambre.\n- Lylou a vu Mya courir avec une boîte.\n- Mya dit qu’Oslo a aboyé devant la porte.\n- Oslo remue la queue devant le panier de Myranda.\n- Myranda est introuvable dans son enclos.\n\nLa police découvre trois indices :\n1. Une trace de terre mène de la commode au panier du lapin.\n2. Un petit morceau de papier brillant est retrouvé dans le panier.\n3. Le bijou est caché sous le foin de Myranda.\n\nQuestion : qui a déplacé le bijou, et pourquoi Oslo semble-t-il si coupable ?",
-    solution: "Myranda est la principale suspecte ! Le bijou a été retrouvé dans son panier et les traces y mènent. Oslo a peut-être simplement suivi la piste ou reniflé le panier. Mais attention : une preuve cachée dans son enclos ne prouve pas à elle seule que Myranda l'a déplacée !"
+    icon: "🌟",
+    title: "Si je devais te décrire en 3 mots❤️",
+    content: "1. Parfaite ! Car tu es une maman parfaite" +
+             "2. Incroyable ! Car tu es la maman la plus cool et gentille sur terre \n" +
+             "3. Reine du dernier mot ! Car tu veux toujours avoir le dernier mot dans une discution 🤣 \n\n" +
+             "💬 Malgré ton caractère, ton envie d'avoir toujours le dernier mot , tu restes une maman exceptionnelle. Ne change jamais, parce que tu es incroyable et que je n'aurais pas pu rêver meilleure maman que toi. Je t'aime fort. ❤️"
   },
   22: {
     icon: "💌",
