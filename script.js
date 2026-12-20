@@ -134,7 +134,7 @@ const surprises = {
   21: {
     icon: "🌟",
     title: "Si je devais te décrire en 3 mots❤️",
-    content: "1. Parfaite ! Car tu es une maman parfaite" +
+    content: "1. Parfaite ! Car tu es une maman parfaite \n" +
              "2. Incroyable ! Car tu es la maman la plus cool et gentille sur terre \n" +
              "3. Reine du dernier mot ! Car tu veux toujours avoir le dernier mot dans une discution 🤣 \n\n" +
              "💬 Malgré ton caractère, ton envie d'avoir toujours le dernier mot , tu restes une maman exceptionnelle. Ne change jamais, parce que tu es incroyable et que je n'aurais pas pu rêver meilleure maman que toi. Je t'aime fort. ❤️"
