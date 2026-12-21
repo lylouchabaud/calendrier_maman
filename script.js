@@ -167,42 +167,7 @@ const surprises = {
              "<img src='https://i.postimg.cc/Dz9M23F6/IMG-20261125-WA0001.jpg' class='zoomable-photo' style='width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 6px; border: 1px solid #f4c96b44; cursor: pointer;' alt='Photo 11'>" +
              "<img src='https://i.postimg.cc/gjdtZyx7/IMG-20261125-WA0002.jpg' class='zoomable-photo' style='width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 6px; border: 1px solid #f4c96b44; cursor: pointer;' alt='Photo 12'>" +
              "</div>"
-  },
-  25: {
-    icon: "🎄",
-    title: "Presque Noël !",
-    content: "Demain c'est le grand jour ! La dernière surprise t'attend demain matin, j'espère qu'elle te plaira !... Je t'aime fort ! ❤️"
-  },
-  26: {
-    icon: "🎄",
-    title: "Presque Noël !",
-    content: "Demain c'est le grand jour ! La dernière surprise t'attend demain matin, j'espère qu'elle te plaira !... Je t'aime fort ! ❤️"
-  },
-  27: {
-    icon: "🎄",
-    title: "Presque Noël !",
-    content: "Demain c'est le grand jour ! La dernière surprise t'attend demain matin, j'espère qu'elle te plaira !... Je t'aime fort ! ❤️"
-  },
-  28: {
-    icon: "🎄",
-    title: "Presque Noël !",
-    content: "Demain c'est le grand jour ! La dernière surprise t'attend demain matin, j'espère qu'elle te plaira !... Je t'aime fort ! ❤️"
-  },
-  29: {
-    icon: "🎄",
-    title: "Presque Noël !",
-    content: "Demain c'est le grand jour ! La dernière surprise t'attend demain matin, j'espère qu'elle te plaira !... Je t'aime fort ! ❤️"
-  },
-  "30: {
-    icon: "🎄",
-    title: "Presque Noël !",
-    content: "Demain c'est le grand jour ! La dernière surprise t'attend demain matin, j'espère qu'elle te plaira !... Je t'aime fort ! ❤️"
-  },
-  31: {
-    icon: "🎄",
-    title: "Presque Noël !",
-    content: "Demain c'est le grand jour ! La dernière surprise t'attend demain matin, j'espère qu'elle te plaira !... Je t'aime fort ! ❤️"
-  },
+  }
 };
 
 const loginScreen = document.getElementById("login-screen");
