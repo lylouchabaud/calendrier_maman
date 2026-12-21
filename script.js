@@ -140,9 +140,9 @@ const surprises = {
              "💬 Malgré ton caractère, ton envie d'avoir toujours le dernier mot , tu restes une maman exceptionnelle. Ne change jamais, parce que tu es incroyable et que je n'aurais pas pu rêver meilleure maman que toi. Je t'aime fort. ❤️"
   },
   22: {
-    icon: "💌",
-    title: "Pensée chaleureuse",
-    content: "À l'approche du 25 décembre, je voulais te dire à quel point j'ai de la chance de t'avoir dans ma vie. 🎄"
+    icon: "🤣",
+    title: "Si tu étais un personnage de film, tu serais…",
+    content: "Si tu étais un personnage de film, tu ressemblerais a Natalie Portman ou Ana de Armas, mais tu serais Cruella(avec emma stone) pour le caractère et Mary Poppins parce que tu veux toujours que les choses sont parfaitement faites🤣🤣🤣, je t'aime bisosus ❤️"
   },
   23: {
     icon: "🎄",
@@ -167,7 +167,42 @@ const surprises = {
              "<img src='https://i.postimg.cc/Dz9M23F6/IMG-20261125-WA0001.jpg' class='zoomable-photo' style='width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 6px; border: 1px solid #f4c96b44; cursor: pointer;' alt='Photo 11'>" +
              "<img src='https://i.postimg.cc/gjdtZyx7/IMG-20261125-WA0002.jpg' class='zoomable-photo' style='width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 6px; border: 1px solid #f4c96b44; cursor: pointer;' alt='Photo 12'>" +
              "</div>"
-  }
+  },
+  25: {
+    icon: "🎄",
+    title: "Presque Noël !",
+    content: "Demain c'est le grand jour ! La dernière surprise t'attend demain matin, j'espère qu'elle te plaira !... Je t'aime fort ! ❤️"
+  },
+  26: {
+    icon: "🎄",
+    title: "Presque Noël !",
+    content: "Demain c'est le grand jour ! La dernière surprise t'attend demain matin, j'espère qu'elle te plaira !... Je t'aime fort ! ❤️"
+  },
+  27: {
+    icon: "🎄",
+    title: "Presque Noël !",
+    content: "Demain c'est le grand jour ! La dernière surprise t'attend demain matin, j'espère qu'elle te plaira !... Je t'aime fort ! ❤️"
+  },
+  28: {
+    icon: "🎄",
+    title: "Presque Noël !",
+    content: "Demain c'est le grand jour ! La dernière surprise t'attend demain matin, j'espère qu'elle te plaira !... Je t'aime fort ! ❤️"
+  },
+  29: {
+    icon: "🎄",
+    title: "Presque Noël !",
+    content: "Demain c'est le grand jour ! La dernière surprise t'attend demain matin, j'espère qu'elle te plaira !... Je t'aime fort ! ❤️"
+  },
+  "30: {
+    icon: "🎄",
+    title: "Presque Noël !",
+    content: "Demain c'est le grand jour ! La dernière surprise t'attend demain matin, j'espère qu'elle te plaira !... Je t'aime fort ! ❤️"
+  },
+  31: {
+    icon: "🎄",
+    title: "Presque Noël !",
+    content: "Demain c'est le grand jour ! La dernière surprise t'attend demain matin, j'espère qu'elle te plaira !... Je t'aime fort ! ❤️"
+  },
 };
 
 const loginScreen = document.getElementById("login-screen");
