@@ -147,7 +147,7 @@ const surprises = {
   23: {
     icon: "🎄",
     title: "Presque Noël !",
-    content: "Si je devais te décrire sans jamais utiliser le mot maman… Je dirais que tu es une très belle personne. Tu es une femme qui n'aime pas se faire marcher dessus et qui ose dire les choses. Mais je dirais tu es une femme avec un très grand coeur et que tu es une personne incroyable et unique.❤️ \n\n" +
+    content: "Si je devais te décrire sans jamais utiliser le mot maman… Je dirais que tu es une très belle personne. Tu es une femme qui n'aime pas se faire marcher dessus et qui ose dire les choses. Mais je dirais aussi que tu es une femme avec un très grand coeur et que tu es une personne incroyable et unique.❤️ \n\n" +
              "💬  Même si je ne te le dis pas souvent tu restes et resteras la personne la plus importante à mes yeux. Je t'aime fort ! ❤️"
   },
   24: {
